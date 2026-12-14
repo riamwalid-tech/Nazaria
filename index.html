@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>NAZARIA – Menswear</title>
+<meta name="claude:search" content="Nazaria, an online menswear store. Photo-led homepage with a three-panel hero, category tiles, styled looks, and product rows for shirts, tees, polos, trousers, jeans, ties, belts, necklaces and rings. Has search, wishlist and a working shopping bag.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:wght@400;500&family=Cinzel:wght@400;500&display=swap"><link rel="stylesheet" href="css/style.css"></head>
+<body id="top">
+<header>
+<nav><button data-view="menu">☰ Menu</button><button data-view="search">Search</button></nav>
+<a class="logo" href="#top" aria-label="Nazaria home">NAZARIA</a>
+<div class="icons"><button data-view="wish">Wishlist <span id="wc"></span></button><button data-view="bag">Bag <span id="bc"></span></button><a href="account.html" id="acc">Login</a></div>
+</header>
+<section class="hero" id="hero"></section>
+<section class="cream"><div class="orn">✺</div><small>MEN</small><h2>Explore the Collection</h2><div class="grid8" id="tiles"></div></section>
+<section class="shelf looks"><small>THE LOOKS</small><h2>Styled for the Season</h2><div class="rw"><button class="rb prev" aria-label="Previous looks">‹</button><div class="reels" id="reels"></div><button class="rb next" aria-label="Next looks">›</button></div></section>
+<div id="shelves"></div>
+<section class="social" id="social"><small>FOLLOW US</small><h2>Join the Nazaria Community</h2><p>New drops, styling ideas and behind-the-scenes, first on our channels.</p><div class="soc" id="soc"></div></section>
+<footer>
+<div class="fcols">
+<div><h4>Help</h4><ul><li><button class="lk" data-info="Client Advisors">Client Advisors</button></li><li><button class="lk" data-info="FAQ’s">FAQ’s</button></li><li><button class="lk" data-info="Product Care">Product Care</button></li><li><button class="lk" data-info="Stores">Stores</button></li></ul></div>
+<div><h4>Services</h4><ul><li><button class="lk" data-info="Repairs">Repairs</button></li><li><button class="lk" data-info="Personalization">Personalization</button></li><li><button class="lk" data-info="Art of Gifting">Art of Gifting</button></li></ul></div>
+<div><h4>About Nazaria</h4><ul><li><button class="lk" data-info="Fashion Shows">Fashion Shows</button></li><li><button class="lk" data-info="Arts &amp; Culture">Arts &amp; Culture</button></li><li><button class="lk" data-info="Sustainability">Sustainability</button></li><li><button class="lk" data-info="Careers">Careers</button></li></ul></div>
+<div><h4>Connect</h4><form id="nl" novalidate><label for="em" style="display:block;color:var(--mute);margin-bottom:8px">Sign up for Nazaria emails and receive the latest news from the Maison.</label><input id="em" type="email" placeholder="Email address" autocomplete="email"><button class="btn" type="submit" style="margin:8px 0 0">Subscribe</button><p id="nlm" role="status"></p></form></div>
+</div>
+<div class="legal"><button class="lk" data-info="Sitemap">Sitemap</button><button class="lk" data-info="Legal &amp; privacy">Legal &amp; privacy</button><button class="lk" data-info="Accessibility statement">Accessibility statement</button><button class="lk" data-info="Cookies">Cookies</button><br><br>Ship to: Belgium</div>
+</footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="dr" role="dialog" aria-modal="true" aria-labelledby="dt"><div class="dh"><h3 id="dt"></h3><button id="dx" aria-label="Close">×</button></div><div class="db" id="db"></div><div class="dfoot" id="df" hidden></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+body.acct{background:var(--cream)}
+.acct header{position:fixed}
+.acct header .logo{font-size:24px}
+.ac{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:56px}
+.ac-img{position:relative;overflow:hidden;background:#111}
+.ac-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ac-card{display:flex;align-items:center;justify-content:center;padding:56px 28px}
+.box{width:100%;max-width:420px}
+.ttl{font-family:Cinzel,Georgia,serif;font-size:26px;font-weight:500;letter-spacing:.12em;text-align:center;margin:0 0 8px}
+.sub{text-align:center;color:var(--mute);font-size:14px;margin:0 0 26px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #e0d5bd;margin-bottom:24px}
+.tabs button{padding:12px 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);position:relative;transition:color .3s}
+.tabs button:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.tabs button[aria-selected=true]{color:var(--ink)}.tabs button[aria-selected=true]:after{transform:scaleX(1)}
+.demo{font-size:12px;color:#7a5b1f;background:#f3e6c4;border-radius:8px;padding:10px 12px;margin:0 0 18px}
+.demo code{font-family:ui-monospace,Menlo,monospace}
+form:not([hidden]){animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.fld input[type=text],.fld input[type=email],.fld input[type=password]{width:100%;padding:14px;border:1px solid #d9cfb9;background:#fff;font:inherit;font-size:15px;border-radius:2px;transition:border-color .25s,box-shadow .25s}
+.fld input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px #b8893b26}
+.fld input[aria-invalid=true]{border-color:#a3202f}
+.pw{position:relative}.pw input{padding-right:64px}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:8px}
+.eye:hover{color:var(--ink)}
+.err{color:#a3202f;font-size:12px;margin:5px 0 0;min-height:0}.err:empty{display:none}
+.hint{font-size:12px;color:var(--mute);margin:5px 0 0}
+.chk label{display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:13px;color:var(--ink);cursor:pointer}
+.chk input{margin-top:3px;accent-color:var(--ink)}
+.row{margin:0 0 16px;text-align:right}.row.c{text-align:center;margin:18px 0 0}
+.lnk{font-size:13px;color:var(--mute);border-bottom:1px solid #c9bd9f;transition:color .25s}.lnk:hover{color:var(--ink)}
+.msg{font-size:13px;margin:0 0 14px;min-height:0}.msg:empty{display:none}
+.msg.bad{color:#a3202f;background:#f9e6e8;padding:10px 12px;border-radius:6px}
+.msg.good{color:#1f4a3a;background:#e3f0e8;padding:10px 12px;border-radius:6px}
+.pbtn{display:block;width:100%;text-align:center;background:var(--ink);color:#fff;border-radius:30px;padding:15px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .3s,background .3s}
+.pbtn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 10px 22px #0003;background:#000}
+.pbtn:disabled{opacity:.6;cursor:wait}
+.gbtn{display:block;width:100%;margin-top:12px;border:1px solid var(--ink);border-radius:30px;padding:14px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;transition:background .3s,color .3s}
+.gbtn:hover{background:var(--ink);color:#fff}
+.avatar{width:76px;height:76px;border-radius:50%;margin:10px auto 14px;display:grid;place-items:center;background:var(--ink);color:#fff;font-family:Cinzel,Georgia,serif;font-size:28px}
+.who{text-align:center;font-family:Cinzel,Georgia,serif;font-size:20px;letter-spacing:.08em;margin:0}
+#v-user .sub{margin:4px 0 22px}
+#v-user .pbtn{margin-top:6px}
+@media(max-width:860px){.ac{grid-template-columns:1fr}.ac-img{height:30vh}.ac-card{padding:32px 20px 56px}}
+@media(prefers-reduced-motion:reduce){form:not([hidden]){animation:none}.tabs button:after,.pbtn{transition:none}}
+html{scroll-padding-top:90px}
+@media(max-width:760px){.acct header .bk{display:none}.acct header .logo{font-size:20px}}

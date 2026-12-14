@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Account – NAZARIA</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:wght@400;500&family=Cinzel:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/account.css">
+</head>
+<body class="acct">
+<header class="solid">
+  <nav><a href="index.html" aria-label="Back to shop">← <span class="bk">Back to shop</span></a></nav>
+  <a class="logo" href="index.html">NAZARIA</a>
+  <div class="icons"><a href="index.html">Shop</a></div>
+</header>
+
+<main class="ac">
+  <div class="ac-img" aria-hidden="true"><img id="aimg" data-m="23" src="images/23.jpg" alt=""></div>
+  <section class="ac-card">
+    <div class="box">
+
+      <div id="v-user" hidden>
+        <h1 class="ttl">My Account</h1>
+        <div class="avatar" id="u-ini" aria-hidden="true"></div>
+        <p class="who" id="u-name"></p><p class="sub" id="u-mail"></p>
+        <p class="msg" role="status" aria-live="polite"></p>
+        <a class="pbtn" href="index.html">Continue shopping</a>
+        <button class="gbtn" id="signout" type="button">Sign out</button>
+      </div>
+
+      <div id="v-auth">
+        <h1 class="ttl" id="ttl">Welcome back</h1>
+        <p class="sub" id="sub">Log in to your Nazaria account.</p>
+        <div class="tabs" role="tablist" id="tabs">
+          <button role="tab" id="t-login" aria-controls="v-login" data-go="login" type="button">Login</button>
+          <button role="tab" id="t-register" aria-controls="v-register" data-go="register" type="button">Create account</button>
+        </div>
+        <p class="demo" id="demo" hidden>Demo mode: accounts are saved in this browser only. Add your Supabase keys in <code>js/config.js</code> for real accounts.</p>
+
+        <form id="v-login" data-mode="login" novalidate>
+          <div class="fld"><label for="l-email">Email</label><input id="l-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254"><p class="err" data-err="email"></p></div>
+          <div class="fld"><label for="l-pass">Password</label><div class="pw"><input id="l-pass" name="password" type="password" autocomplete="current-password" maxlength="72"><button type="button" class="eye" data-eye aria-pressed="false" aria-label="Show password">Show</button></div><p class="err" data-err="password"></p></div>
+          <p class="row"><button type="button" class="lnk" data-go="forgot">Forgot password?</button></p>
+          <p class="msg" role="alert" aria-live="polite"></p>
+          <button class="pbtn" type="submit">Login</button>
+        </form>
+
+        <form id="v-register" data-mode="register" novalidate hidden>
+          <div class="fld"><label for="r-name">Full name</label><input id="r-name" name="name" type="text" autocomplete="name" maxlength="60"><p class="err" data-err="name"></p></div>
+          <div class="fld"><label for="r-email">Email</label><input id="r-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254"><p class="err" data-err="email"></p></div>
+          <div class="fld"><label for="r-pass">Password</label><div class="pw"><input id="r-pass" name="password" type="password" autocomplete="new-password" maxlength="72" aria-describedby="r-hint"><button type="button" class="eye" data-eye aria-pressed="false" aria-label="Show password">Show</button></div><p class="hint" id="r-hint">At least 8 characters with a letter and a number.</p><p class="err" data-err="password"></p></div>
+          <div class="fld"><label for="r-conf">Confirm password</label><input id="r-conf" name="confirm" type="password" autocomplete="new-password" maxlength="72"><p class="err" data-err="confirm"></p></div>
+          <div class="fld chk"><label><input name="terms" type="checkbox"> <span>I agree to the Terms and Privacy Policy.</span></label><p class="err" data-err="terms"></p></div>
+          <p class="msg" role="alert" aria-live="polite"></p>
+          <button class="pbtn" type="submit">Create account</button>
+        </form>
+
+        <form id="v-forgot" data-mode="forgot" novalidate hidden>
+          <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254"><p class="err" data-err="email"></p></div>
+          <p class="msg" role="alert" aria-live="polite"></p>
+          <button class="pbtn" type="submit">Send reset link</button>
+          <p class="row c"><button type="button" class="lnk" data-go="login">Back to login</button></p>
+        </form>
+
+        <form id="v-reset" data-mode="reset" novalidate hidden>
+          <div class="fld"><label for="n-pass">New password</label><div class="pw"><input id="n-pass" name="password" type="password" autocomplete="new-password" maxlength="72"><button type="button" class="eye" data-eye aria-pressed="false" aria-label="Show password">Show</button></div><p class="err" data-err="password"></p></div>
+          <div class="fld"><label for="n-conf">Confirm new password</label><input id="n-conf" name="confirm" type="password" autocomplete="new-password" maxlength="72"><p class="err" data-err="confirm"></p></div>
+          <p class="msg" role="alert" aria-live="polite"></p>
+          <button class="pbtn" type="submit">Save new password</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
